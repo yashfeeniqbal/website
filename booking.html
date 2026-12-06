@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <!-- BOOTSTRAP LINK -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <!-- BOOTSTRAP ICON LINK -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+     <!-- FONT AWSOME LINK -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+      <!-- aANIMATION LINK -->
+         <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main-body w-100">
+    <div class="main-section">
+        <div class="mx auto rounded-pill nav-main">
+    <nav class="navbar md:navbar-expand ps-8 pe-12">
+  <div class="container-fluid ">
+    <span class="navbar-brand" ><img src="assets/logo-2.jfif" alt="logo" class="w-4"></span>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body mb-2 md:mb-0">
+        <ul class="nav navbar-nav me-auto md:mx-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="pricing.html" aria-current="page">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="pricing.html">Pricing</a>
+          </li>
+            <li class="nav-item">
+            <a class="nav-link" href="proile.html">Profile</a>
+          </li>
+            <li class="nav-item">
+            <a class="nav-link" href="form.html">Form</a>
+          </li>
+            <li class="nav-item">
+            <a class="nav-link" href="booking.html">Booking</a>
+          </li>
+          </ul>
+          </div>
+          </dialog></div>
+          </nav>
+
+  <main class="py-4 py-md-5 flex-grow-1">
+    <div class="container">
+
+    
+      <div class="mb-4">
+        <span class="badge rounded-pill px-3 py-2 mb-2" style="background-color: rgba(46,155,79,0.14); color: #1E7A3E;">
+          Doorstep Service Scheduling
+        </span>
+        <h1 class="h2 fw-bold text-ink mb-1">Book  Manage Your Services</h1>
+        <p class="text-muted small mb-0">
+          Schedule a verified professional and review your upcoming bookings below.
+        </p>
+      </div>
+
+  
+      <div class="row g-4">
+
+     
+        <div class="col-12 lg:col-6">
+          <section class="bg-mint rounded-4 p-4 p-md-5 h-100">
+            <h2 class="h4 fw-bold text-ink mb-1">New Service Booking</h2>
+            <p class="small text-muted mb-4">Fields marked with <span class="text-danger">*</span> are required.</p>
+
+        
+            <div id="confirmed" class="alert alert-success rounded-3 mb-4" role="alert">
+              <i class="fa-solid fa-circle-check me-1" aria-hidden="true"></i>
+              Your booking request has been submitted with status <strong>Pending</strong>!
+            </div>
+
+            <form action="#">
+              <div class="row g-3">
+
+            
+                <div class="col-12 md:col-6">
+                  <label for="name" class="form-label fw-semibold small">Full Name *</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="form-control"
+                    placeholder="e.g., Usman Tariq"
+                    minlength="3"
+                    required
+                  />
+                </div>
+
+             
+                <div class="col-12 md:col-6">
+                  <label for="phone" class="form-label fw-semibold small">Phone Number *</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    class="form-control"
+                    placeholder="0300-1234567"
+                   
+                  />
+                </div>
+
+                <div class="col-12 md:col-6">
+                  <label for="service" class="form-label fw-semibold small">Service *</label>
+                  <select id="service" name="service" class="form-select" required>
+                    <option value="">Select service...</option>
+                    <option value="electrician">Home Services — Electrician</option>
+                    <option value="plumbing">Home Services — Plumbing</option>
+                    <option value="ac-repair">Home Services — AC Technician</option>
+                    <option value="doctor">Health — Dr. Ayesha Siddiqui</option>
+                    <option value="tutor">Education — BrightMinds Tutors</option>
+                  </select>
+                </div>
+
+                <div class="col-12 md:col-6">
+                  <label for="area" class="form-label fw-semibold small">Area *</label>
+                  <select id="area" name="area" class="form-select" required>
+                    <option value="">Choose area...</option>
+                    <option value="DHA">DHA</option>
+                    <option value="Clifton">Clifton</option>
+                    <option value="PECHS">PECHS</option>
+                    <option value="Bahadurabad">Bahadurabad</option>
+                    <option value="Gulshan-e-Iqbal">Gulshan-e-Iqbal</option>
+                    <option value="Gulistan-e-Johar">Gulistan-e-Johar</option>
+                  </select>
+                </div>
+
+                <div class="col-12 md:col-6">
+                  <label for="date" class="form-label fw-semibold small">Date *</label>
+                  <input type="date" id="date" name="date" class="form-control" required />
+                </div>
+
+                <div class="col-12 md:col-6">
+                  <label for="timeSlot" class="form-label fw-semibold small">Time Slot *</label>
+                  <select id="timeSlot" name="timeSlot" class="form-select" required>
+                    <option value="">Select slot...</option>
+                    <option value="morning">Morning (9 AM – 12 PM)</option>
+                    <option value="afternoon">Afternoon (12 PM – 4 PM)</option>
+                    <option value="evening">Evening (4 PM – 8 PM)</option>
+                  </select>
+                </div>
+
+  
+                <div class="col-12">
+                  <label for="notes" class="form-label fw-semibold small">Address  Notes (Optional)</label>
+                  <textarea
+                    id="notes"
+                    name="notes"
+                    class="form-control"
+                    rows="3"
+                    maxlength="250"
+                    placeholder="House/flat number, landmark, or issue details..."
+                  ></textarea>
+                </div>
+
+ 
+                <div class="col-12 pt-2 d-flex flex-column sm:flex-row gap-2">
+                  <button type="submit" class="btn btn-sahulat py-3 px-4 rounded-pill flex-grow-1">
+                    <i class="fa-solid fa-calendar-check me-2" aria-hidden="true"></i> Confirm Booking
+                  </button>
+                  <button type="reset" class="btn btn-outline-secondary py-3 px-4 rounded-pill">
+                    Clear
+                  </button>
+                </div>
+
+              </div>
+            </form>
+          </section>
+        </div>
+
+
+        <div class="col-12 lg:col-6" id="my-bookings">
+          <section class="card border rounded-4 p-4 p-md-5 h-100">
+            <div class="mb-4">
+              <h2 class="h4 fw-bold text-ink mb-0">My Bookings</h2>
+              <p class="small text-muted mb-0">Your recent and upcoming service appointments</p>
+            </div>
+
+            <div class="d-flex flex-column gap-3">
+
+              <div class="border rounded-4 p-3 p-md-4 bg-white">
+                <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+                  <div>
+                    <span class="small text-muted fw-semibold">#SHL-1042</span>
+                    <h3 class="h6 fw-bold text-ink mb-0">Health — Dr. Ayesha Siddiqui</h3>
+                  </div>
+                  <span class="badge rounded-pill px-3 py-1 status-pending">Pending</span>
+                </div>
+                <div class="small text-muted d-flex flex-wrap gap-3 mb-2">
+                  <span><i class="fa-solid fa-user text-sahulat-blue me-1"></i>Usman Tariq</span>
+                  <span><i class="fa-solid fa-phone text-sahulat-green me-1"></i>0300-1234567</span>
+                  <span><i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i>DHA Phase 6</span>
+                </div>
+                <div class="small text-ink fw-semibold">
+                  <i class="fa-regular fa-clock text-sahulat-green me-1"></i> 2026-12-08 &bull; Morning (9 AM – 12 PM)
+                </div>
+              </div>
+
+              <div class="border rounded-4 p-3 p-md-4 bg-white">
+                <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+                  <div>
+                    <span class="small text-muted fw-semibold">#SHL-1039</span>
+                    <h3 class="h6 fw-bold text-ink mb-0">Home Services — Electrician</h3>
+                  </div>
+                  <span class="badge rounded-pill px-3 py-1 status-confirmed">Confirmed</span>
+                </div>
+                <div class="small text-muted d-flex flex-wrap gap-3 mb-2">
+                  <span><i class="fa-solid fa-user text-sahulat-blue me-1"></i>Usman Tariq</span>
+                  <span><i class="fa-solid fa-phone text-sahulat-green me-1"></i>0300-1234567</span>
+                  <span><i class="fa-solid fa-location-dot text-sahulat-blue me-1"></i>Clifton Block 4</span>
+                </div>
+                <div class="small text-ink fw-semibold">
+                  <i class="fa-regular fa-clock text-sahulat-green me-1"></i> 2026-12-05  Evening (4 PM – 8 PM)
+                </div>
+              </div>
+
+            </div>
+          </section>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-ink text-white pt-12 pb-8" role="contentinfo">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      
+      <div class="d-grid-cols-1 md:cols-2 lg:grid-cols-12 gap-8">
+
+        
+        <div class="lg:col-span-4">
+          <div class="flex items-center gap-2.5 mb-2">
+            <svg class="w-8 h-8 shrink-0" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M20 4L6 10V20C6 28.8 12 36.8 20 39C28 36.8 34 28.8 34 20V10L20 4Z" stroke="#2E9B4F" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M13 21L18 26L28 15" stroke="#1D5FA8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="text-2xl font-extrabold tracking-wide text-sahulat-blue">SAHULAT</span>
+          </div>
+          <p class="text-sm font-semibold text-fresh-green mb-3">Home Services Simplified</p>
+          <p class="text-sm text-white/70 leading-relaxed lg:pr-4">
+            Trusted, verified home maintenance, repair, and everyday essential services right at your doorstep across Pakistan.
+          </p>
+        </div>
+
+        
+        <div class="lg:col-span-2">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Services</h2>
+          <ul class="space-y-2.5 text-sm text-white/80">
+            <li><a href="#providers" class="hover:text-fresh-green transition-colors">Home Cleaning</a></li>
+            <li><a href="#providers" class="hover:text-fresh-green transition-colors">Plumbing</a></li>
+            <li><a href="#providers" class="hover:text-fresh-green transition-colors">Electrical</a></li>
+            <li><a href="#providers" class="hover:text-fresh-green transition-colors">Appliance Repair</a></li>
+            <li><a href="#providers" class="hover:text-fresh-green transition-colors">Painting</a></li>
+            <li><a href="#providers" class="hover:text-fresh-green transition-colors">Pest Control</a></li>
+          </ul>
+        </div>
+
+        
+        <div class="lg:col-span-3">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Company</h2>
+          <ul class="space-y-2.5 text-sm text-white/80">
+            <li><a href="#about" class="hover:text-fresh-green transition-colors">About Us</a></li>
+            <li><a href="#categories" class="hover:text-fresh-green transition-colors">Service Categories</a></li>
+            <li><a href="#bookings" class="hover:text-fresh-green transition-colors">My Bookings</a></li>
+            <li><a href="#terms" class="hover:text-fresh-green transition-colors">Terms of Service</a></li>
+            <li><a href="#privacy" class="hover:text-fresh-green transition-colors">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+
+        <div class="lg:col-span-3">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-white mb-4">Contact Social</h2>
+          <ul class="space-y-3 text-sm text-white/80 mb-5">
+            <li class="flex items-center gap-2.5">
+              <span class="text-fresh-green font-bold" aria-hidden="true">742;</span>
+              <a href="tel:+923001234567" class="hover:text-fresh-green transition-colors">+92 300 1234567</a>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="text-fresh-green font-bold" aria-hidden="true">9993;</span>
+              <a href="mailto:support@sahulat.pk" class="hover:text-fresh-green transition-colors">support@sahulat.pk</a>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-fresh-green font-bold" aria-hidden="true">9906;</span>
+              <span>Karachi, Lahore Islamabad, Pakistan</span>
+            </li>
+          </ul>
+
+          <div class="flex items-center gap-3" aria-label="Social media links">
+            <a href="#facebook" aria-label="Sahulat on Facebook" class="w-9 h-9 rounded-full bg-white/10 hover:bg-sahulat-green flex items-center justify-center transition-colors">
+              <span class="text-xs font-bold">f</span>
+            </a>
+            <a href="#twitter" aria-label="Sahulat on X" class="w-9 h-9 rounded-full bg-white/10 hover:bg-sahulat-green flex items-center justify-center transition-colors">
+              <span class="text-xs font-bold">X</span>
+            </a>
+            <a href="#instagram" aria-label="Sahulat on Instagram" class="w-9 h-9 rounded-full bg-white/10 hover:bg-sahulat-green flex items-center justify-center transition-colors">
+              <span class="text-xs font-bold">in</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="border-t border-white/15 mt-10 pt-6 flex flex-col md:flex-row items-center justify-between gap-2 text-xs text-white/60">
+        <p> 2026 Sahulat Home Services. All rights reserved.</p>
+        <p>Built with the Sahulat Design System</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+</body>
+</html>
+
+
+
+
